@@ -165,6 +165,13 @@ export const CHUNKS = [
     tags: "course completion huawei ict academy datacom networking networks certificate 2026",
     text: "Two Huawei ICT Academy course completion certificates: Computer Networks Experiment (issued 2026-09-09) and HCIA-Datacom V1.0 Course (issued 2026-10-11). Course completions don't expire. Both certificate images are on the Certifications page.",
   },
+  {
+    id: "cert-aws-mla",
+    page: "Certifications",
+    title: "AWS Machine Learning Engineer Associate (MLA-C02) domain reviews",
+    tags: "course completion aws amazon training certification machine learning engineer associate mla-c02 domain review ml cloud 2026",
+    text: "Four AWS Training & Certification course completion certificates, all completed 2026-11-16: Domain 1, 2, 3 and 4 Review courses for the AWS Certified Machine Learning Engineer - Associate (MLA-C02) exam. These are exam-prep course completions, not the AWS certification itself. Course completions don't expire. All four certificates are on the Certifications page.",
+  },
 
   // ---------- Blog ----------
   {

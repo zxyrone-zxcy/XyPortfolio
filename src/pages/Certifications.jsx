@@ -1,6 +1,14 @@
 import React, { useEffect, useRef } from 'react';
 import computerNetCertificate from '../assets/certifications/Computer_Net_Certificate.png';
 import datacomCourseCompletion from '../assets/certifications/HCIA-Datacom V1. Course Completion.png';
+import awsMlaDomain1 from '../assets/certifications/AWS-MLA-C02-Domain-1-Review.png';
+import awsMlaDomain1Pdf from '../assets/certifications/4682bb9e-fc3f-486c-987a-14a13d94ce3f.pdf';
+import awsMlaDomain2 from '../assets/certifications/AWS-MLA-C02-Domain-2-Review.png';
+import awsMlaDomain2Pdf from '../assets/certifications/76ab764d-aa99-4092-bde4-7d844e0656af.pdf';
+import awsMlaDomain3 from '../assets/certifications/AWS-MLA-C02-Domain-3-Review.png';
+import awsMlaDomain3Pdf from '../assets/certifications/bd254015-a320-48ae-89ad-bc056dd77646.pdf';
+import awsMlaDomain4 from '../assets/certifications/AWS-MLA-C02-Domain-4-Review.png';
+import awsMlaDomain4Pdf from '../assets/certifications/7b7aa7a8-2938-405b-ab89-088c313c91a8.pdf';
 import comptiaBadge from '../assets/certifications/badges/comptia-itf.png';
 import ciscoJs1Badge from '../assets/certifications/badges/cisco-js1.png';
 import ciscoJs2Badge from '../assets/certifications/badges/cisco-js2.png';
@@ -64,6 +72,19 @@ const courses = [
     expires: null,
     url: datacomCourseCompletion,
   },
+  ...[
+    [1, awsMlaDomain1, awsMlaDomain1Pdf],
+    [2, awsMlaDomain2, awsMlaDomain2Pdf],
+    [3, awsMlaDomain3, awsMlaDomain3Pdf],
+    [4, awsMlaDomain4, awsMlaDomain4Pdf],
+  ].map(([domain, image, pdf]) => ({
+    title: `Domain ${domain} Review: AWS Certified Machine Learning Engineer – Associate (MLA-C02) – AWS Training & Certification`,
+    image,
+    status: 'Completed',
+    issued: '2026-11-16',
+    expires: null,
+    url: pdf,
+  })),
 ];
 
 const formatDate = (iso) =>
