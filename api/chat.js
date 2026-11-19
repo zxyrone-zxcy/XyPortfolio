@@ -1,5 +1,3 @@
-// Serverless endpoint (Vercel) that proxies chat messages to Gemini.
-// The API key stays on the server: set GEMINI_API_KEY in Vercel env vars / .env.local.
 import { retrieve, formatContext } from "../knowledge/retrieve.js";
 
 const MODEL =process.env.GEMINI_MODEL || "gemini-3.5-flash-lite";
