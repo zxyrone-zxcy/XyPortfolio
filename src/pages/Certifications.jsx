@@ -9,6 +9,11 @@ import awsMlaDomain3 from '../assets/certifications/AWS-MLA-C02-Domain-3-Review.
 import awsMlaDomain3Pdf from '../assets/certifications/bd254015-a320-48ae-89ad-bc056dd77646.pdf';
 import awsMlaDomain4 from '../assets/certifications/AWS-MLA-C02-Domain-4-Review.png';
 import awsMlaDomain4Pdf from '../assets/certifications/7b7aa7a8-2938-405b-ab89-088c313c91a8.pdf';
+import anthropicMcp from '../assets/certifications/anthropic-intro-to-mcp.jpg';
+import anthropicAgentSkills from '../assets/certifications/anthropic-intro-to-agent-skills.jpg';
+import anthropicClaudeCode from '../assets/certifications/anthropic-claude-code-in-action.jpg';
+import anthropicAiFluency from '../assets/certifications/anthropic-ai-capabilities-limitations.jpg';
+import anthropicClaudeApi from '../assets/certifications/anthropic-claude-api.jpg';
 import comptiaBadge from '../assets/certifications/badges/comptia-itf.png';
 import ciscoJs1Badge from '../assets/certifications/badges/cisco-js1.png';
 import ciscoJs2Badge from '../assets/certifications/badges/cisco-js2.png';
@@ -85,10 +90,33 @@ const courses = [
     expires: null,
     url: pdf,
   })),
+  // Anthropic Academy courses: only the month is known, so dates are YYYY-MM.
+  ...[
+    ['Introduction to Model Context Protocol (MCP) – Anthropic', anthropicMcp, '2026-11', 'kqv27nxcztat'],
+    ['Introduction to Agent Skills – Anthropic', anthropicAgentSkills, '2026-11', 'yfsyi5im3q96'],
+    ['AI Fluency: AI Capabilities and Limitations – Anthropic', anthropicAiFluency, '2026-11', '4b7u2yujk3fo'],
+    ['Building with the Claude API – Anthropic', anthropicClaudeApi, '2026-11', 'mrhrnhgsuqxs'],
+    ['Claude Code in Action – Anthropic', anthropicClaudeCode, '2026-12', 'uggdvmopkbhf'],
+  ].map(([title, image, issued, credentialId]) => ({
+    title,
+    image,
+    status: 'Completed',
+    issued,
+    expires: null,
+    url: `https://verify.skilljar.com/c/${credentialId}`,
+  })),
 ];
 
-const formatDate = (iso) =>
-  new Date(`${iso}T00:00:00Z`).toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric', timeZone: 'UTC' });
+// Accepts YYYY-MM-DD, or YYYY-MM when only the month is known.
+const formatDate = (iso) => {
+  const monthOnly = iso.length === 7;
+  return new Date(`${monthOnly ? `${iso}-01` : iso}T00:00:00Z`).toLocaleDateString('en-US', {
+    month: 'short',
+    ...(monthOnly ? {} : { day: 'numeric' }),
+    year: 'numeric',
+    timeZone: 'UTC',
+  });
+};
 
 // One item layout shared by both sections, so credentials and courses line up identically.
 function CredentialItem({ title, image, status, issued, expires, url }) {
