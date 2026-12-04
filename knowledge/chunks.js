@@ -191,7 +191,7 @@ export const CHUNKS = [
   {
     id: "blog-curious",
     page: "Blog",
-    title: "Blog: The curious young Xy",
+    title: "Blog: The curiosity that drives me",
     tags: "blog story high school growth effort teamwork technology editing programming journey",
     text: "In high school Xy discovered more about himself: growing interest in technology, working with computers, editing videos and photos, and eventually programming. He had achievements and failures, and learned that results depend on the effort he gives and that teamwork (with different priorities and responsibility levels) taught him patience and responsibility.",
   },
@@ -205,8 +205,8 @@ export const CHUNKS = [
   {
     id: "blog-failing",
     page: "Blog",
-    title: "Blog: Failing is learning (Java certification)",
-    tags: "blog failure failed java certification specialist pearson vue exam setback lesson",
-    text: "Xy failed the Java Certification Specialist exam through Pearson VUE and was disappointed, but realized one failure is only a step in a longer journey: being a student isn't about getting everything right on the first try, and failure shows where to grow.",
+    title: "Blog: Failing is learning (Java and AWS certification exams)",
+    tags: "blog failure failed java certification specialist pearson vue aws ai ml machine learning engineer associate mla-c02 exam setback lesson",
+    text: "In college Xy failed two certification exams: the Java Certification Specialist exam through Pearson VUE, and the AWS Certified Machine Learning Engineer - Associate (MLA-C02) exam, which a friend gave him the chance to take. He was disappointed, but realized one failure is only a step in a longer journey: being a student isn't about getting everything right on the first try, and failure shows where to grow.",
   },
 ];
