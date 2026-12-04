@@ -8,7 +8,7 @@ import profilePhoto from '../assets/shared/1x1 Picture.jpg';
 import myPhotoshoot from '../assets/home/MyPhotoshoot.jpg';
 import heroPhoto from '../assets/home/hero.png';
 import meMyself from '../assets/home/MeMyself.jpg';
-import cvPdf from '../assets/home/Zamudio,Xyrone Edmund_CV.pdf';
+import cvPdf from '../assets/home/Zamudio_Xyrone_Edmund_Resume.pdf';
 import SpotifyPlayer from '../components/SpotifyPlayer';
 import Cassette from '../components/Cassette';
 import SectionHeader from '../components/SectionHeader';
