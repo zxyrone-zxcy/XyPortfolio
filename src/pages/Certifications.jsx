@@ -18,6 +18,7 @@ import comptiaBadge from '../assets/certifications/badges/comptia-itf.png';
 import ciscoJs1Badge from '../assets/certifications/badges/cisco-js1.png';
 import ciscoJs2Badge from '../assets/certifications/badges/cisco-js2.png';
 import databasesBadge from '../assets/certifications/badges/its-databases.png';
+import claudeDeveloperBadge from '../assets/certifications/badges/claude-certified-developer.png';
 import SectionHeader from '../components/SectionHeader';
 import '../styles/global.css';
 import '../styles/responsive.css';
@@ -57,6 +58,14 @@ const credentials = [
     issued: '2026-05-06',
     expires: '2031-05-06',
     url: 'https://www.credly.com/badges/284ae140-9ca6-4365-ac18-77f81311a9af/public_url',
+  },
+  {
+    title: 'Claude Certified Developer – Foundations',
+    image: claudeDeveloperBadge,
+    status: 'Earned',
+    issued: '2026-12-02',
+    expires: '2027-12-02',
+    url: 'https://www.credly.com/badges/c5cbae78-ba8c-4126-8acb-2be801d77abf/public_url',
   },
 ];
 

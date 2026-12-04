@@ -101,13 +101,6 @@ export const CHUNKS = [
     text: "Simple Log-In System is a group project to create a reliable security system. Live: https://simple-login-system-grupo.vercel.app/",
   },
   {
-    id: "proj-mockup",
-    page: "Projects",
-    title: "Log-In Mock Up",
-    tags: "project design prototype ui ux figma interface",
-    text: "Log-In Mock Up is a design prototype for a log-in interface (view the mockup image on the Projects page).",
-  },
-  {
     id: "proj-aws-reviewer",
     page: "Projects",
     title: "AWS-AI/ML Reviewer",
@@ -137,6 +130,13 @@ export const CHUNKS = [
   },
 
   // ---------- Certifications ----------
+  {
+    id: "cert-overview",
+    page: "Certifications",
+    title: "All certifications and course completions",
+    tags: "list all certifications certificates credentials badges courses completions how many overview",
+    text: "Professional credentials (Credly badges): CompTIA IT Fundamentals+, Cisco JavaScript Essentials 1 and 2, IT Specialist - Databases (Certiport) and Claude Certified Developer - Foundations (Anthropic). Course completions: two Huawei ICT Academy courses (Computer Networks Experiment, HCIA-Datacom V1.0), four AWS MLA-C02 domain review courses, and five Anthropic courses (AI Fluency, Building with the Claude API, Introduction to MCP, Introduction to Agent Skills, Claude Code in Action). Details and links are on the Certifications page.",
+  },
   {
     id: "cert-comptia",
     page: "Certifications",
@@ -171,6 +171,20 @@ export const CHUNKS = [
     title: "AWS Machine Learning Engineer Associate (MLA-C02) domain reviews",
     tags: "course completion aws amazon training certification machine learning engineer associate mla-c02 domain review ml cloud 2026",
     text: "Four AWS Training & Certification course completion certificates, all completed 2026-11-16: Domain 1, 2, 3 and 4 Review courses for the AWS Certified Machine Learning Engineer - Associate (MLA-C02) exam. These are exam-prep course completions, not the AWS certification itself. Course completions don't expire. All four certificates are on the Certifications page.",
+  },
+  {
+    id: "cert-claude-developer",
+    page: "Certifications",
+    title: "Claude Certified Developer - Foundations (Anthropic)",
+    tags: "certification certificate credential anthropic claude certified developer foundations ai llm api agents mcp earned badge credly",
+    text: "Claude Certified Developer - Foundations (Anthropic), earned, issued 2026-12-02, expires 2027-12-02. Covers building, integrating and shipping production applications and agents on Claude using the Claude API, Claude Code, custom tools and MCP servers. Badge: https://www.credly.com/badges/c5cbae78-ba8c-4126-8acb-2be801d77abf/public_url",
+  },
+  {
+    id: "cert-anthropic-courses",
+    page: "Certifications",
+    title: "Anthropic Academy course completions (Claude, MCP, agent skills)",
+    tags: "course completion anthropic academy claude ai fluency capabilities limitations api model context protocol mcp agent skills claude code certificate 2026",
+    text: "Five Anthropic course completion certificates: AI Fluency: AI Capabilities and Limitations (Nov 2026), Building with the Claude API (Nov 2026), Introduction to Model Context Protocol (MCP) (Nov 2026), Introduction to Agent Skills (Nov 2026) and Claude Code in Action (Dec 2026). Course completions don't expire. All five certificates are on the Certifications page.",
   },
 
   // ---------- Blog ----------

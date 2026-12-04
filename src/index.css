@@ -876,39 +876,6 @@ body {
 .project-card-art::after {
   display: none;
 }
-.project-image-viewer {
-  position: fixed;
-  z-index: 1000;
-  inset: 0;
-  display: grid;
-  place-items: center;
-  padding: 3rem;
-  background: rgba(4, 8, 15, .94);
-}
-.project-image-viewer img {
-  display: block;
-  max-width: 100%;
-  max-height: 90vh;
-  object-fit: contain;
-}
-.project-image-viewer-close {
-  position: absolute;
-  top: 1rem;
-  right: 1rem;
-  display: grid;
-  width: 2.75rem;
-  height: 2.75rem;
-  place-items: center;
-  border: 1px solid rgba(204, 224, 255, .38);
-  border-radius: .5rem;
-  color: #f2f6ff;
-  background: rgba(18, 28, 43, .9);
-  cursor: pointer;
-}
-.project-image-viewer-close:focus-visible {
-  outline: 2px solid #78adff;
-  outline-offset: 3px;
-}
 .project-card-copy { padding: .15rem .35rem .3rem; }
 .project-card-copy h2 {
   margin: 0;

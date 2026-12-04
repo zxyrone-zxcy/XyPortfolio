@@ -1,10 +1,9 @@
-import React, { useEffect, useRef, useState } from 'react';
-import { ChevronLeft, ChevronRight, ExternalLink, MoreHorizontal, X, ZoomIn } from 'lucide-react';
+import React, { useRef, useState } from 'react';
+import { ChevronLeft, ChevronRight, ExternalLink, MoreHorizontal } from 'lucide-react';
 import '../styles/steam-shelf.css';
 import SectionHeader from '../components/SectionHeader';
 import signWiseImage from '../assets/projects/SignWiseASL.png';
 import simpleLoginImage from '../assets/projects/simple-login-sys.png';
-import mockupLoginImage from '../assets/projects/MockUpLogInDesign.png';
 import AWSMLCReviewer from '../assets/projects/AWS-AIML-REVEIWER.png';
 import underemploymentImage from '../assets/projects/DatasetsUnderemployment.png';
 import tarantechImage from '../assets/projects/trantech.png';
@@ -19,7 +18,6 @@ const Projects = () => {
   const [selectedIndex, setSelectedIndex] = useState(0);
   const cardRefs = useRef([]);
   const [selectedSocialIndex, setSelectedSocialIndex] = useState(0);
-  const [isMockupZoomOpen, setIsMockupZoomOpen] = useState(false);
   const swipeStartRef = useRef(null);
   const suppressSwipeClickRef = useRef(false);
 
@@ -46,7 +44,6 @@ const Projects = () => {
   const projects = [
     { id: 1, title: 'SignWise: American Sign Language', description: 'A project to learn American Sign Language for People.', image: signWiseImage, url: 'https://signwiseasl.vercel.app/' },
     { id: 2, title: 'Simple Log-In System', description: 'A group project to create a reliable security system.', image: simpleLoginImage, url: 'https://simple-login-system-grupo.vercel.app/' },
-    { id: 3, title: 'Log-In Mock Up', description: 'A design prototype for log-in interface.', image: mockupLoginImage, imageFit: 'contain', url: null, zoomable: true },
     { id: 4, title: 'AWS-AI/ML Reviewer', description: 'A website reviewer for the people taking MLC-CO1 or ME1-CO2(beta).', image: AWSMLCReviewer, imageFit: 'contain', url: 'https://aws-reviewer-aimlengr.vercel.app/'},
     { id: 5, title: 'PH Underemployment Dashboard', description: 'A dashboard visualizing underemployment datasets in the Philippines.', image: underemploymentImage, url: 'https://ph-underemployment-dashboard.vercel.app/' },
     { id: 6, title: 'TaranTech E-Portfolio', description: 'An e-portfolio website showcasing TaranTech.', image: tarantechImage, url: 'https://tarantech-eportfolio.vercel.app/' },
@@ -90,22 +87,6 @@ const Projects = () => {
     },
   ];
 
-  useEffect(() => {
-    if (!isMockupZoomOpen) return undefined;
-
-    const handleKeyDown = (event) => {
-      if (event.key === 'Escape') setIsMockupZoomOpen(false);
-    };
-    const previousOverflow = document.body.style.overflow;
-    document.body.style.overflow = 'hidden';
-    document.addEventListener('keydown', handleKeyDown);
-
-    return () => {
-      document.body.style.overflow = previousOverflow;
-      document.removeEventListener('keydown', handleKeyDown);
-    };
-  }, [isMockupZoomOpen]);
-
   const handleCardClick = (index) => {
     const project = projects[index];
     if (index !== selectedIndex % projects.length) {
@@ -115,8 +96,6 @@ const Projects = () => {
 
     if (project.url) {
       window.open(project.url, '_blank', 'noopener,noreferrer');
-    } else if (project.zoomable) {
-      setIsMockupZoomOpen(true);
     }
   };
 
@@ -191,8 +170,6 @@ const Projects = () => {
             <div className="steam-shelf" role="list" aria-label="Projects">
               {projects.map((project, index) => {
                 const isActive = index === selectedIndex % projects.length;
-                const actionLabel = project.url ? 'View project' : project.zoomable ? 'View mockup' : null;
-                const ActionIcon = project.url ? ExternalLink : ZoomIn;
 
                 return (
                   <article
@@ -219,10 +196,10 @@ const Projects = () => {
                     <div className="steam-card-info">
                       <h3 className="steam-card-info-title">{project.title}</h3>
                       <p className="steam-card-info-text">{project.description}</p>
-                      {actionLabel && (
+                      {project.url && (
                         <span className="steam-card-action">
-                          <ActionIcon size={15} aria-hidden="true" />
-                          {actionLabel}
+                          <ExternalLink size={15} aria-hidden="true" />
+                          View project
                         </span>
                       )}
                     </div>
@@ -353,29 +330,6 @@ const Projects = () => {
           </div>
         </div>
       </section>
-
-      {isMockupZoomOpen && (
-        <div
-          className="project-image-viewer"
-          role="dialog"
-          aria-modal="true"
-          aria-label="Log-In Mock Up image"
-          onClick={(event) => {
-            if (event.target === event.currentTarget) setIsMockupZoomOpen(false);
-          }}
-        >
-          <button
-            className="project-image-viewer-close"
-            type="button"
-            aria-label="Close image viewer"
-            autoFocus
-            onClick={() => setIsMockupZoomOpen(false)}
-          >
-            <X size={22} aria-hidden="true" />
-          </button>
-          <img src={mockupLoginImage} alt="Log-In Mock Up design" />
-        </div>
-      )}
 
     </main>
   );
