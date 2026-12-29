@@ -1,9 +1,8 @@
 import React, { useEffect, useRef, useState } from 'react';
 import { animate } from 'motion/react';
-import { ArrowDown, Download, Facebook, Instagram, Linkedin, Code2, Orbit } from 'lucide-react';
+import { ArrowDown, Download, Facebook, Instagram, Linkedin, Code2 } from 'lucide-react';
 import { FaJava } from 'react-icons/fa';
-import { SiVite, SiReact, SiMongodb, SiLaravel, SiPython, SiSupabase, SiGithubcopilot, SiClaude } from 'react-icons/si';
-import { TbBrandOpenai } from 'react-icons/tb';
+import { SiVite, SiReact, SiMongodb, SiLaravel, SiPython, SiSupabase } from 'react-icons/si';
 import profilePhoto from '../assets/shared/1x1 Picture.jpg';
 import myPhotoshoot from '../assets/home/MyPhotoshoot.jpg';
 import heroPhoto from '../assets/home/hero.png';
@@ -40,15 +39,6 @@ const techGroups = [
       { name: 'Oracle Database', Icon: OracleIcon, style: 'technology-oracle' },
       { name: 'MongoDB', Icon: SiMongodb, style: 'technology-mongodb' },
       { name: 'Supabase', Icon: SiSupabase, style: 'technology-supabase' },
-    ],
-  },
-  {
-    label: 'Agentic AI tools',
-    items: [
-      { name: 'GitHub Copilot Chat', Icon: SiGithubcopilot, style: 'technology-copilot' },
-      { name: 'Antigravity', Icon: Orbit, style: 'technology-antigravity' },
-      { name: 'Claude', Icon: SiClaude, style: 'technology-claude' },
-      { name: 'Codex', Icon: TbBrandOpenai, style: 'technology-codex' },
     ],
   },
 ];
@@ -180,7 +170,7 @@ const Home = () => {
             </div>
 
             <p className="hero-description">
-              I build thoughtful digital systems and turn data into useful decisions, and I'm sharpening that craft by working with AI to design, build, and ship faster and smarter.
+              I build thoughtful digital systems and turn data into useful decisions, sharpening my craft to design, build, and ship with care.
             </p>
 
             <div className="hero-social">
